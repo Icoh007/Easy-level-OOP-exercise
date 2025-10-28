@@ -1,0 +1,54 @@
+# ======= PYTHON CACHE & COMPILAÇÃO =======
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ======= AMBIENTES VIRTUAIS =======
+env/
+venv/
+ENV/
+.venv/
+pip-wheel-metadata/
+
+# ======= LOGS E TEMPORÁRIOS =======
+*.log
+*.tmp
+*.bak
+
+# ======= CONFIGURAÇÕES DE IDE =======
+.vscode/
+.idea/
+*.code-workspace
+
+# ======= TESTES E SAÍDAS =======
+*.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# ======= ARQUIVOS DE DADOS (futuros bancos, relatórios etc.) =======
+*.db
+*.sqlite3
+*.csv
+*.json
+
+# ======= ARQUIVOS DE SEGURANÇA =======
+.env
+*.key
+*.pem
+*.crt
+
+# ======= SISTEMA DO PROJETO =======
+# O painel e o main são essenciais, então NÃO devem ser ignorados.
+# Mas se futuramente criar arquivos auxiliares de teste ou backup, ignore-os:
+*_test.py
+*_backup.py
+*_old.py
+panel.py
+
+# ======= SISTEMAS OPERACIONAIS =======
+.DS_Store
+Thumbs.db
