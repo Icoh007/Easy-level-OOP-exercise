@@ -1,27 +1,27 @@
-# ======= PYTHON CACHE & COMPILAÇÃO =======
+# ======= PYTHON CACHE & COMPILATION =======
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# ======= AMBIENTES VIRTUAIS =======
+# ======= VIRTUAL ENVIRONMENTS =======
 env/
 venv/
 ENV/
 .venv/
 pip-wheel-metadata/
 
-# ======= LOGS E TEMPORÁRIOS =======
+# ======= LOGS & TEMPORARY FILES =======
 *.log
 *.tmp
 *.bak
 
-# ======= CONFIGURAÇÕES DE IDE =======
+# ======= IDE CONFIGURATION FILES =======
 .vscode/
 .idea/
 *.code-workspace
 
-# ======= TESTES E SAÍDAS =======
+# ======= TESTS & OUTPUTS =======
 *.pytest_cache/
 .coverage
 htmlcov/
@@ -29,26 +29,29 @@ dist/
 build/
 *.egg-info/
 
-# ======= ARQUIVOS DE DADOS (futuros bancos, relatórios etc.) =======
+# ======= DATA FILES (future databases, reports, etc.) =======
 *.db
 *.sqlite3
 *.csv
 *.json
 
-# ======= ARQUIVOS DE SEGURANÇA =======
+# ======= SECURITY FILES =======
 .env
 *.key
 *.pem
 *.crt
 
-# ======= SISTEMA DO PROJETO =======
-# O painel e o main são essenciais, então NÃO devem ser ignorados.
-# Mas se futuramente criar arquivos auxiliares de teste ou backup, ignore-os:
+# ======= PROJECT SYSTEM FILES =======
+# The dashboard and main scripts are essential and MUST NOT be ignored.
+# But if you create auxiliary test or backup files in the future, ignore them:
 *_test.py
 *_backup.py
 *_old.py
 panel.py
 
-# ======= SISTEMAS OPERACIONAIS =======
+# Ignore the current panel file (work in progress)
+panel.py
+
+# ======= OPERATING SYSTEM FILES =======
 .DS_Store
 Thumbs.db
